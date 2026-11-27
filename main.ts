@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 // The Error 404 gag is a common printer joke; the strike line is the
 // printer's own voice with a real comeback — no please, no thank-you, and
 // you still hit it when it pauses. More sticker-worthy.
+// Why it wins: the printer is not broken, it has simply had enough.
 const ENTRY =
   "I am not jammed. I am on strike — no please, no thank-you, and you still hit me when I pause.";
 
